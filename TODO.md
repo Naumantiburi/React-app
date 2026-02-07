@@ -1,0 +1,27 @@
+# TODO List for Fixing and Running the React App
+
+- [x] Update package.json scripts to use Vite instead of react-scripts
+- [x] Replace missing asset imports in Section1.js with placeholder images
+- [x] Replace missing asset imports in Section2.js with placeholder images
+- [x] Replace missing asset imports in Section3.js with placeholder images
+- [x] Replace missing asset imports in Section4.js with placeholder images
+- [x] Replace missing asset imports in Section5.js with placeholder images
+- [x] Replace missing asset imports in Section6.js with placeholder images
+- [x] Replace missing asset imports in Header.js with placeholder images
+- [x] Install dependencies using npm install
+- [x] Run the app using npm run dev
+- [x] Copy actual food assets from ../../im/Food_Assets/assets to public/assets
+- [x] Update image paths in Section1.jsx to use actual hero image
+- [x] Update image paths in Section2.jsx to use actual about images
+- [x] Update image paths in Section3.jsx to use actual menu burger images
+- [x] Update image paths in Section4.jsx to use actual promotion image
+- [x] Update image paths in Section5.jsx to use actual shop and brand images
+- [x] Update logo path in Header.jsx to use actual logo
+- [x] Create additional pages: About, Menu, Blog, Shop, Contact
+- [x] Add routing for new pages in App.jsx
+- [x] Update CSS paths to use public/assets for background images
+- [x] Add smooth scrolling to CSS
+- [x] Ensure app runs without errors and displays all images correctly
+- [x] Copy actual images from im folder to public/assets
+- [x] Update all image imports to use the copied assets
+- [x] Start the development server successfully
